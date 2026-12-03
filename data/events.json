@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T06:50:53.047Z",
+  "checkedAt": "2026-12-03T11:28:10.856Z",
   "timeZone": "America/New_York",
   "sources": [
     {
@@ -12,7 +12,7 @@
     {
       "name": "BEA",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "url": "https://www.bea.gov/news/schedule"
     },
     {
@@ -29,24 +29,6 @@
     }
   ],
   "events": [
-    {
-      "startsAt": "2026-10-28T14:00:00-04:00",
-      "title": "FOMC Rate Decision",
-      "titleZh": "FOMC 利率决议",
-      "impact": "critical",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "id": "2026-10-28t14:00:00-04:00|fomc-rate-decision|federal-reserve"
-    },
-    {
-      "startsAt": "2026-10-28T14:30:00-04:00",
-      "title": "FOMC Press Conference",
-      "titleZh": "FOMC 新闻发布会",
-      "impact": "critical",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "id": "2026-10-28t14:30:00-04:00|fomc-press-conference|federal-reserve"
-    },
     {
       "startsAt": "2026-10-30T08:30:00-04:00",
       "title": "Employment Cost Index",
@@ -100,15 +82,6 @@
       "source": "BLS fallback",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "id": "2026-12-01t10:00:00-05:00|jolts|bls-fallback"
-    },
-    {
-      "startsAt": "2026-12-02T08:30:00-05:00",
-      "title": "GDP",
-      "titleZh": "国内生产总值 GDP",
-      "impact": "critical",
-      "source": "BEA",
-      "url": "https://www.bea.gov/news/schedule",
-      "id": "2026-12-02t08:30:00-05:00|gdp|bea"
     },
     {
       "startsAt": "2026-12-04T08:30:00-05:00",
