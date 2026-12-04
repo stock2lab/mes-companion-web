@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T11:28:10.856Z",
+  "checkedAt": "2026-12-04T17:54:35.218Z",
   "timeZone": "America/New_York",
   "sources": [
     {
@@ -29,15 +29,6 @@
     }
   ],
   "events": [
-    {
-      "startsAt": "2026-10-30T08:30:00-04:00",
-      "title": "Employment Cost Index",
-      "titleZh": "就业成本指数 ECI",
-      "impact": "high",
-      "source": "BLS fallback",
-      "url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
-      "id": "2026-10-30t08:30:00-04:00|employment-cost-index|bls-fallback"
-    },
     {
       "startsAt": "2026-11-03T10:00:00-05:00",
       "title": "JOLTS",
