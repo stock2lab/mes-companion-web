@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T02:33:44.731Z",
+  "checkedAt": "2026-12-12T02:24:56.288Z",
   "timeZone": "America/New_York",
   "sources": [
     {
@@ -29,15 +29,6 @@
     }
   ],
   "events": [
-    {
-      "startsAt": "2026-11-06T08:30:00-05:00",
-      "title": "Employment Situation",
-      "titleZh": "非农就业报告",
-      "impact": "critical",
-      "source": "BLS fallback",
-      "url": "https://www.bls.gov/schedule/2026/11_sched_list.htm",
-      "id": "2026-11-06t08:30:00-05:00|employment-situation|bls-fallback"
-    },
     {
       "startsAt": "2026-11-10T08:30:00-05:00",
       "title": "CPI",
