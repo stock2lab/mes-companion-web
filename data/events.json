@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T06:33:50.042Z",
+  "checkedAt": "2026-12-16T04:17:23.420Z",
   "timeZone": "America/New_York",
   "sources": [
     {
@@ -29,15 +29,6 @@
     }
   ],
   "events": [
-    {
-      "startsAt": "2026-11-10T08:30:00-05:00",
-      "title": "CPI",
-      "titleZh": "消费者价格指数 CPI",
-      "impact": "critical",
-      "source": "BLS fallback",
-      "url": "https://www.bls.gov/schedule/2026/11_sched_list.htm",
-      "id": "2026-11-10t08:30:00-05:00|cpi|bls-fallback"
-    },
     {
       "startsAt": "2026-11-13T08:30:00-05:00",
       "title": "PPI",
