@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T17:08:18.340Z",
+  "checkedAt": "2027-01-01T17:19:30.187Z",
   "timeZone": "America/New_York",
   "sources": [
     {
@@ -12,7 +12,7 @@
     {
       "name": "BEA",
       "status": "ok",
-      "count": 0,
+      "count": 37,
       "url": "https://www.bea.gov/news/schedule"
     },
     {
@@ -84,6 +84,15 @@
       "id": "2026-12-15t08:30:00-05:00|ppi|bls-fallback"
     },
     {
+      "startsAt": "2027-01-07T08:30:00-05:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-01-07t08:30:00-05:00|international-trade|bea"
+    },
+    {
       "startsAt": "2027-01-08T08:30:00-05:00",
       "title": "Employment Situation",
       "titleZh": "非农就业报告",
@@ -100,6 +109,330 @@
       "source": "BLS fallback",
       "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
       "id": "2027-01-13t08:30:00-05:00|cpi|bls-fallback"
+    },
+    {
+      "startsAt": "2027-01-28T08:30:00-05:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-01-28t08:30:00-05:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-01-28T08:30:00-05:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-01-28t08:30:00-05:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-02-04T08:30:00-05:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-02-04t08:30:00-05:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-02-25T08:30:00-05:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-02-25t08:30:00-05:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-02-25T08:30:00-05:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-02-25t08:30:00-05:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-03-09T08:30:00-05:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-03-09t08:30:00-05:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-03-31T08:30:00-04:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-03-31t08:30:00-04:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-03-31T08:30:00-04:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-03-31t08:30:00-04:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-04-06T08:30:00-04:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-04-06t08:30:00-04:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-04-29T08:30:00-04:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-04-29t08:30:00-04:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-04-29T08:30:00-04:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-04-29t08:30:00-04:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-05-05T08:30:00-04:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-05-05t08:30:00-04:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-05-27T08:30:00-04:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-05-27t08:30:00-04:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-05-27T08:30:00-04:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-05-27t08:30:00-04:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-06-09T08:30:00-04:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-06-09t08:30:00-04:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-06-25T08:30:00-04:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-06-25t08:30:00-04:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-06-25T08:30:00-04:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-06-25t08:30:00-04:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-07-07T08:30:00-04:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-07-07t08:30:00-04:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-07-29T08:30:00-04:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-07-29t08:30:00-04:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-07-29T08:30:00-04:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-07-29t08:30:00-04:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-08-05T08:30:00-04:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-08-05t08:30:00-04:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-08-25T08:30:00-04:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-08-25t08:30:00-04:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-08-25T08:30:00-04:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-08-25t08:30:00-04:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-09-08T08:30:00-04:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-09-08t08:30:00-04:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-09-30T08:30:00-04:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-09-30t08:30:00-04:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-09-30T08:30:00-04:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-09-30t08:30:00-04:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-10-06T08:30:00-04:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-10-06t08:30:00-04:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-10-28T08:30:00-04:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-10-28t08:30:00-04:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-10-28T08:30:00-04:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-10-28t08:30:00-04:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-11-04T08:30:00-04:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-11-04t08:30:00-04:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-11-24T08:30:00-05:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-11-24t08:30:00-05:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-11-24T08:30:00-05:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-11-24t08:30:00-05:00|personal-income-outlays|bea"
+    },
+    {
+      "startsAt": "2027-12-01T08:30:00-05:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-12-01t08:30:00-05:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-12-07T08:30:00-05:00",
+      "title": "International Trade",
+      "titleZh": "国际贸易",
+      "impact": "medium",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-12-07t08:30:00-05:00|international-trade|bea"
+    },
+    {
+      "startsAt": "2027-12-22T08:30:00-05:00",
+      "title": "GDP",
+      "titleZh": "国内生产总值 GDP",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-12-22t08:30:00-05:00|gdp|bea"
+    },
+    {
+      "startsAt": "2027-12-22T08:30:00-05:00",
+      "title": "Personal Income & Outlays",
+      "titleZh": "个人收入与支出 / PCE",
+      "impact": "critical",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "id": "2027-12-22t08:30:00-05:00|personal-income-outlays|bea"
     }
   ]
 }
